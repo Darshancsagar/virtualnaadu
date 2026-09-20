@@ -32,7 +32,7 @@ export default function MapSection({ places }: MapSectionProps) {
           transition={{ duration: 0.6 }}
           className="mb-10 text-center"
         >
-          <Typography variant="h3" className="font-bold text-orange-800 mb-4">
+          <Typography variant="h3" className="font-bold text-green-800 mb-4">
             Explore Malenaadu on the Map
           </Typography>
           <Typography className="text-gray-600  mx-auto">
@@ -63,17 +63,17 @@ export default function MapSection({ places }: MapSectionProps) {
                   key={place.name}
                   center={[lat, lng]}
                   radius={9}
-                  pathOptions={{ color: "#EF6C00", fillColor: "#FBBF24", fillOpacity: 0.95 }}
+                  pathOptions={{ color: "#2E7D32", fillColor: "#66BB6A", fillOpacity: 0.95 }}
                 >
                   <Popup>
                     <Box>
-                      <Typography variant="subtitle1" className="font-semibold text-orange-700 mb-1">
+                      <Typography variant="subtitle1" className="font-semibold text-green-700 mb-1">
                         {place.name}
                       </Typography>
                       <Typography variant="body2" className="text-gray-700 mb-2">
                         {place.description}
                       </Typography>
-                      <Link href={`/place/${encodeURIComponent(place.name)}`} style={{ color: "#EF6C00", fontWeight: 600 }}>
+                      <Link href={`/place/${encodeURIComponent(place.name)}`} style={{ color: "#2E7D32", fontWeight: 600 }}>
                         View Details
                       </Link>
                     </Box>

@@ -68,7 +68,7 @@ export default function HomePage() {
     }
   };
   return (
-    <Box className="bg-gradient-to-b from-orange-50 via-white to-green-50 min-h-screen">
+    <Box className="bg-gradient-to-b from-green-50 via-white to-green-50 min-h-screen">
       {/* Hero Section */}
       <Box
         component={motion.div}
@@ -93,12 +93,12 @@ export default function HomePage() {
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-            className="absolute -top-40 -right-40 w-96 h-96 bg-orange-400/10 rounded-full blur-3xl"
+            className="absolute -top-40 -right-40 w-96 h-96 bg-green-400/10 rounded-full blur-3xl"
           />
           <motion.div
             animate={{ rotate: -360 }}
             transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-            className="absolute -bottom-40 -left-40 w-96 h-96 bg-orange-400/10 rounded-full blur-3xl"
+            className="absolute -bottom-40 -left-40 w-96 h-96 bg-green-400/10 rounded-full blur-3xl"
           />
         </Box>
 
@@ -113,8 +113,8 @@ export default function HomePage() {
               icon={<ExploreIcon />}
               label="Discover Malenadu"
               sx={{
-                backgroundColor: "#FFB74D",
-                color: "#E65100",
+                backgroundColor: "#A5D6A7",
+                color: "#1B5E20",
                 fontSize: "14px",
                 padding: "20px 12px",
                 marginBottom: 3,
@@ -124,7 +124,7 @@ export default function HomePage() {
               variant="h2"
               className="font-bold mb-4 text-4xl sm:text-5xl md:text-7xl text-white drop-shadow-2xl leading-tight"
             >
-              Welcome to <span className="text-orange-300">Malenaadu</span>
+              Welcome to <span className="text-green-200">Malenaadu</span>
             </Typography>
             <Typography
               variant="h6"
@@ -146,17 +146,17 @@ export default function HomePage() {
                 variant="contained"
                 endIcon={<EastIcon />}
                 sx={{
-                  backgroundColor: "#FFB74D",
-                  color: "#E65100",
+                  backgroundColor: "#A5D6A7",
+                  color: "#1B5E20",
                   padding: "14px 32px",
                   fontSize: "16px",
                   fontWeight: 600,
                   borderRadius: "12px",
                   transition: "all 0.3s ease",
                   "&:hover": {
-                    backgroundColor: "#FFA726",
+                    backgroundColor: "#81C784",
                     transform: "translateY(-3px)",
-                    boxShadow: "0 12px 24px rgba(255, 167, 38, 0.4)",
+                    boxShadow: "0 12px 24px rgba(46, 125, 50, 0.35)",
                   },
                 }}
               >
@@ -167,19 +167,19 @@ export default function HomePage() {
               <Button
                 variant="outlined"
                 sx={{
-                  borderColor: "#FFB74D",
-                  color: "#FFB74D",
+                  borderColor: "#A5D6A7",
+                  color: "#A5D6A7",
                   padding: "14px 32px",
                   fontSize: "16px",
                   fontWeight: 600,
                   borderRadius: "12px",
-                  border: "2px solid #FFB74D",
+                  border: "2px solid #A5D6A7",
                   transition: "all 0.3s ease",
                   "&:hover": {
-                    backgroundColor: "#FFB74D",
-                    color: "#E65100",
+                    backgroundColor: "#A5D6A7",
+                    color: "#1B5E20",
                     transform: "translateY(-3px)",
-                    boxShadow: "0 12px 24px rgba(255, 167, 38, 0.4)",
+                    boxShadow: "0 12px 24px rgba(46, 125, 50, 0.35)",
                   },
                 }}
               >
@@ -236,10 +236,10 @@ export default function HomePage() {
                         borderWidth: "2px",
                       },
                       "&:hover fieldset": {
-                        borderColor: "#EF6C00",
+                        borderColor: "#2E7D32",
                       },
                       "&.Mui-focused fieldset": {
-                        borderColor: "#EF6C00",
+                        borderColor: "#2E7D32",
                         borderWidth: "2px",
                       },
                     },
@@ -250,7 +250,7 @@ export default function HomePage() {
                   InputProps={{
                     endAdornment: (
                       <InputAdornment position="end">
-                        <SearchIcon sx={{ color: "#EF6C00", fontSize: 28 }} />
+                        <SearchIcon sx={{ color: "#2E7D32", fontSize: 28 }} />
                       </InputAdornment>
                     ),
                   }}
@@ -259,7 +259,7 @@ export default function HomePage() {
                   variant="contained"
                   onClick={() => handleSearch()}
                   sx={{
-                    backgroundColor: "#EF6C00",
+                    backgroundColor: "#2E7D32",
                     color: "white",
                     padding: "16px 32px",
                     fontSize: "16px",
@@ -268,9 +268,9 @@ export default function HomePage() {
                     whiteSpace: "nowrap",
                     transition: "all 0.3s ease",
                     "&:hover": {
-                      backgroundColor: "#E65100",
+                      backgroundColor: "#1B5E20",
                       transform: "translateY(-2px)",
-                      boxShadow: "0 8px 20px rgba(230, 81, 0, 0.3)",
+                      boxShadow: "0 8px 20px rgba(46, 125, 50, 0.3)",
                     },
                   }}
                 >
@@ -297,19 +297,19 @@ export default function HomePage() {
                         label={item.label}
                         onClick={() => handleTagClick(item.tag)}
                         sx={{
-                          backgroundColor: "#FFF3E0",
-                          color: "#E65100",
+                          backgroundColor: "#E8F5E9",
+                          color: "#1B5E20",
                           fontSize: "14px",
                           fontWeight: 600,
                           padding: "20px 8px",
                           cursor: "pointer",
                           transition: "all 0.3s ease",
-                          border: "1px solid #FFB74D",
+                          border: "1px solid #A5D6A7",
                           "&:hover": {
-                            backgroundColor: "#FFB74D",
+                            backgroundColor: "#A5D6A7",
                             color: "white",
                             transform: "translateY(-2px)",
-                            boxShadow: "0 6px 12px rgba(255, 167, 38, 0.3)",
+                            boxShadow: "0 6px 12px rgba(46, 125, 50, 0.28)",
                           },
                         }}
                       />
@@ -327,8 +327,8 @@ export default function HomePage() {
 
       {/* About Section */}
       <Box className="py-20 bg-white relative overflow-hidden">
-        <Box className="absolute top-0 left-0 w-40 h-40 bg-orange-100/20 rounded-full blur-3xl" />
-        <Box className="absolute bottom-0 right-0 w-40 h-40 bg-orange-100/20 rounded-full blur-3xl" />
+        <Box className="absolute top-0 left-0 w-40 h-40 bg-green-100/20 rounded-full blur-3xl" />
+        <Box className="absolute bottom-0 right-0 w-40 h-40 bg-green-100/20 rounded-full blur-3xl" />
         
         <Container className="relative z-10">
           <motion.div
@@ -338,16 +338,16 @@ export default function HomePage() {
             transition={{ duration: 0.6 }}
           >
             <Box className="text-center mb-12">
-              <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full mb-4">
+              <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-green-400 to-green-800 rounded-full mb-4">
                 <LandscapeIcon sx={{ color: "white", fontSize: 32 }} />
               </Box>
               <Typography
                 variant="h3"
-                className="font-bold text-orange-800 mb-4"
+                className="font-bold text-green-800 mb-4"
               >
                 About Malenaadu
               </Typography>
-              <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#EF6C00", height: 3 }} />
+              <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#2E7D32", height: 3 }} />
             </Box>
 
             <Typography
@@ -376,11 +376,11 @@ export default function HomePage() {
             </Box>
             <Typography
               variant="h3"
-              className="font-bold text-orange-800 mb-4"
+              className="font-bold text-green-800 mb-4"
             >
               Top Places to Visit
             </Typography>
-            <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#EF6C00", height: 3 }} />
+            <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#2E7D32", height: 3 }} />
             <Typography className="text-gray-600 max-w-2xl mx-auto">
               Explore the most beautiful and captivating destinations across Malenadu
             </Typography>
@@ -402,9 +402,9 @@ export default function HomePage() {
                 whileHover={{ y: -10 }}
               >
                 <Link href={`/place/${place.name}`} style={{ textDecoration: "none" }}>
-                  <Card className="hover:shadow-2xl transition-all duration-300 cursor-pointer h-full overflow-hidden border border-orange-100"
+                  <Card className="hover:shadow-2xl transition-all duration-300 cursor-pointer h-full overflow-hidden border border-green-100"
                     sx={{
-                      background: "linear-gradient(135deg, #FFF3E0 0%, #FFFFFF 100%)",
+                      background: "linear-gradient(135deg, #F1F8E9 0%, #FFFFFF 100%)",
                       borderRadius: 3,
                     }}
                   >
@@ -432,8 +432,8 @@ export default function HomePage() {
                           position: "absolute",
                           top: 12,
                           right: 12,
-                          backgroundColor: "#FFB74D",
-                          color: "#E65100",
+                          backgroundColor: "#A5D6A7",
+                          color: "#1B5E20",
                           fontWeight: 600,
                         }}
                       />
@@ -441,7 +441,7 @@ export default function HomePage() {
                     <CardContent>
                       <Typography
                         variant="h6"
-                        className="font-semibold text-orange-700 mb-2"
+                        className="font-semibold text-green-700 mb-2"
                       >
                         {place.name}
                       </Typography>
@@ -451,10 +451,10 @@ export default function HomePage() {
                       <Button
                         size="small"
                         sx={{ 
-                          color: "#EF6C00", 
+                          color: "#2E7D32", 
                           fontWeight: 600,
                           "&:hover": {
-                            backgroundColor: "#FFF3E0",
+                            backgroundColor: "#E8F5E9",
                           }
                         }}
                       >
@@ -470,8 +470,8 @@ export default function HomePage() {
       </Container>
 
       {/* Gallery Section */}
-      <Box className="py-20 bg-gradient-to-r from-orange-50 to-orange-50 relative overflow-hidden">
-        <Box className="absolute top-0 right-0 w-40 h-40 bg-orange-100/20 rounded-full blur-3xl" />
+      <Box className="py-20 bg-gradient-to-r from-green-50 to-green-50 relative overflow-hidden">
+        <Box className="absolute top-0 right-0 w-40 h-40 bg-green-100/20 rounded-full blur-3xl" />
         
         <Container className="relative z-10">
           <motion.div
@@ -486,11 +486,11 @@ export default function HomePage() {
               </Box>
               <Typography
                 variant="h3"
-                className="font-bold text-orange-800 mb-4"
+                className="font-bold text-green-800 mb-4"
               >
                 Gallery
               </Typography>
-              <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#EF6C00", height: 3 }} />
+              <Divider sx={{ width: "100px", margin: "0 auto 20px", backgroundColor: "#2E7D32", height: 3 }} />
             </Box>
           </motion.div>
 
@@ -504,7 +504,7 @@ export default function HomePage() {
                   transition={{ duration: 0.4, delay: i * 0.05 }}
                   whileHover={{ scale: 1.02 }}
                 >
-                  <div className="aspect-[3/2] w-full rounded-xl shadow-lg overflow-hidden group cursor-pointer border border-orange-100">
+                  <div className="aspect-[3/2] w-full rounded-xl shadow-lg overflow-hidden group cursor-pointer border border-green-100">
                     <img
                       src={img.image}
                       alt={`Gallery ${img.name}`}
@@ -521,7 +521,7 @@ export default function HomePage() {
               <Button 
                 variant="contained"
                 sx={{
-                  backgroundColor: "#EF6C00",
+                  backgroundColor: "#2E7D32",
                   color: "white",
                   padding: "12px 32px",
                   fontSize: "16px",
@@ -530,9 +530,9 @@ export default function HomePage() {
                   transition: "all 0.3s ease",
                   cursor: "pointer",
                   "&:hover": {
-                    backgroundColor: "#E65100",
+                    backgroundColor: "#1B5E20",
                     transform: "translateY(-3px)",
-                    boxShadow: "0 8px 20px rgba(230, 81, 0, 0.3)",
+                    boxShadow: "0 8px 20px rgba(46, 125, 50, 0.3)",
                   },
                 }}
               >
@@ -544,7 +544,7 @@ export default function HomePage() {
       </Box>
 
       {/* CTA Section */}
-      <Box className="py-16 sm:py-20 md:py-24 bg-gradient-to-r from-orange-600 to-orange-600 text-white relative overflow-hidden">
+      <Box className="py-16 sm:py-20 md:py-24 bg-gradient-to-r from-green-700 to-green-800 text-white relative overflow-hidden">
         <Box className="absolute top-0 left-0 w-40 h-40 bg-white/10 rounded-full blur-3xl" />
         <Box className="absolute bottom-0 right-0 w-40 h-40 bg-white/10 rounded-full blur-3xl" />
         
@@ -564,7 +564,7 @@ export default function HomePage() {
             </Typography>
             <Typography 
               variant="body1" 
-              className="text-orange-50 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl w-full"
+              className="text-green-50 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl w-full"
             >
               Start your journey through Karnataka's most beautiful destinations. From waterfalls to mountain peaks, adventure awaits!
             </Typography>
@@ -574,8 +574,8 @@ export default function HomePage() {
                 endIcon={<EastIcon />}
                 fullWidth
                 sx={{
-                  backgroundColor: "#FFB74D",
-                  color: "#E65100",
+                  backgroundColor: "#A5D6A7",
+                  color: "#1B5E20",
                   padding: "12px 28px",
                   fontSize: "15px",
                   fontWeight: 600,
@@ -590,9 +590,9 @@ export default function HomePage() {
                   justifyContent: "center",
                   gap: "8px",
                   "&:hover": {
-                    backgroundColor: "#FFA726",
+                    backgroundColor: "#81C784",
                     transform: "translateY(-4px)",
-                    boxShadow: "0 12px 24px rgba(255, 167, 38, 0.4)",
+                    boxShadow: "0 12px 24px rgba(46, 125, 50, 0.35)",
                   },
                   "&:active": {
                     transform: "translateY(-2px)",

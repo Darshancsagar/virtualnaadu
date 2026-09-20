@@ -135,7 +135,7 @@ export default function Places() {
 
       {/* Active Filters Display */}
       {(search || tag) && (
-        <Box className="bg-orange-50 border-b-2 border-orange-200 py-4">
+        <Box className="bg-green-50 border-b-2 border-green-200 py-4">
           <Container>
             <Box className="flex items-center justify-between gap-4 flex-wrap">
               <Box className="flex items-center gap-2 flex-wrap">
@@ -145,8 +145,8 @@ export default function Places() {
                     label={`Search: ${search}`}
                     onDelete={clearFilters}
                     sx={{
-                      backgroundColor: "#FFB74D",
-                      color: "#E65100",
+                      backgroundColor: "#A5D6A7",
+                      color: "#1B5E20",
                       fontWeight: 600,
                     }}
                   />
@@ -156,8 +156,8 @@ export default function Places() {
                     label={`Category: ${tag}`}
                     onDelete={clearFilters}
                     sx={{
-                      backgroundColor: "#FFB74D",
-                      color: "#E65100",
+                      backgroundColor: "#A5D6A7",
+                      color: "#1B5E20",
                       fontWeight: 600,
                     }}
                   />

@@ -48,7 +48,7 @@ export default function Navbar() {
       sx={{ 
         width: 280,
         height: "100vh",
-        background: "linear-gradient(180deg, #EF6C00 0%, #E65100 100%)",
+        background: "linear-gradient(180deg, #2E7D32 0%, #1B5E20 100%)",
         padding: 2,
       }}
     >
@@ -65,7 +65,7 @@ export default function Navbar() {
             🌿 Malenaadu
           </Typography>
           <Box sx={{ backgroundColor: "rgba(255, 255, 255, 0.2)", px: 0.5, py: 0.2, borderRadius: 1, backdropFilter: "blur(10px)" }}>
-            <Typography sx={{ fontSize: "10px", fontWeight: "600", color: "#FFB74D", textTransform: "uppercase", letterSpacing: "0.5px" }}>
+            <Typography sx={{ fontSize: "10px", fontWeight: "600", color: "#A5D6A7", textTransform: "uppercase", letterSpacing: "0.5px" }}>
               ✨ AI Powered
             </Typography>
           </Box>
@@ -104,7 +104,7 @@ export default function Navbar() {
                 alignItems: "center",
               }}
             >
-              <Box sx={{ display: "flex", color: "#FFB74D" }}>
+              <Box sx={{ display: "flex", color: "#A5D6A7" }}>
                 {item.icon}
               </Box>
               <ListItemText 
@@ -134,7 +134,7 @@ export default function Navbar() {
       <AppBar 
         position="sticky"
         sx={{
-          background: "linear-gradient(90deg, #EF6C00 0%, #E65100 100%)",
+          background: "linear-gradient(90deg, #2E7D32 0%, #1B5E20 100%)",
           boxShadow: "0 4px 20px rgba(0, 0, 0, 0.1)",
           backdropFilter: "blur(10px)",
           backgroundColor: "rgba(46, 125, 50, 0.95)",
@@ -239,7 +239,7 @@ export default function Navbar() {
                         left: 0,
                         width: "0%",
                         height: "2px",
-                        backgroundColor: "#FFB74D",
+                        backgroundColor: "#A5D6A7",
                         transition: "width 0.3s ease",
                       },
                       "&:hover::after": {

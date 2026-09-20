@@ -532,32 +532,32 @@ const decodedName = decodeURIComponent(name as string);
               className="mb-8"
             >
               <Card
-                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-orange-500"
+                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-green-600"
                 sx={{
-                  background: "linear-gradient(135deg, #FFE0B2 0%, #FFFFFF 100%)",
+                  background: "linear-gradient(135deg, #F1F8E9 0%, #FFFFFF 100%)",
                 }}
               >
                 <CardContent>
                   <Box className="flex items-start gap-3">
                     <Box
                       sx={{
-                        backgroundColor: "#FFE0B2",
+                        backgroundColor: "#E8F5E9",
                         borderRadius: 2,
                         padding: 1,
                       }}
                     >
                       <AttractionsIcon
-                        sx={{ color: "#E65100", fontSize: 28 }}
+                        sx={{ color: "#2E7D32", fontSize: 28 }}
                       />
                     </Box>
                     <Box className="w-full">
                       <Typography
                         variant="h6"
-                        className="font-bold text-orange-800 mb-2"
+                        className="font-bold text-green-800 mb-2"
                       >
                         Attractions
                       </Typography>
-                      <Divider sx={{ mb: 2, backgroundColor: "#FFCC80" }} />
+                      <Divider sx={{ mb: 2, backgroundColor: "#A5D6A7" }} />
                       <Typography variant="body2" color="text.secondary">
                         {detail.attractions}
                       </Typography>

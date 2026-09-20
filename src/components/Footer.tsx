@@ -106,9 +106,9 @@ const Footer = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <Box className="bg-gradient-to-r from-orange-900/20 via-orange-800/15 to-orange-900/20 border border-orange-700/30 rounded-lg p-4 mb-4">
-            <Typography variant="caption" className="text-orange-200/80 text-xs leading-relaxed block">
-              <span className="font-semibold text-orange-100">✨ AI-Generated Content Disclaimer:</span> This website is entirely created using Artificial Intelligence. All place descriptions, details, and information are AI-generated. While we strive for accuracy, please verify specific details with official sources before planning your visits. Images may be AI-generated or from stock sources.
+          <Box className="bg-gradient-to-r from-green-900/25 via-green-800/20 to-green-900/25 border border-green-700/35 rounded-lg p-4 mb-4">
+            <Typography variant="caption" className="text-green-100/80 text-xs leading-relaxed block">
+              <span className="font-semibold text-green-50">✨ AI-Generated Content Disclaimer:</span> This website is entirely created using Artificial Intelligence. All place descriptions, details, and information are AI-generated. While we strive for accuracy, please verify specific details with official sources before planning your visits. Images may be AI-generated or from stock sources.
             </Typography>
           </Box>
         </motion.div>
