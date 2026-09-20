@@ -1,13 +1,11 @@
-"use client";
-
-import { useEffect, useState } from "react";
+import Head from "next/head";
+import type { GetServerSideProps } from "next";
 import {
   Box,
   Button,
   Card,
   CardContent,
   CardMedia,
-  CircularProgress,
   Container,
   Grid,
   Typography,
@@ -24,7 +22,7 @@ interface YoutubeVideo {
   snippet: {
     title: string;
     publishedAt: string;
-    description:string;
+    description: string;
 
     thumbnails: {
       high: {
@@ -42,63 +40,130 @@ interface YoutubeVideo {
   };
 }
 
-export default function LatestVideos() {
-  const [videos, setVideos] = useState<YoutubeVideo[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    fetch("/api/youtube")
-      .then((res) => res.json())
-      .then((data) => {
-        setVideos(data);
-      })
-      .finally(() => {
-        setLoading(false);
-      });
-  }, []);
-
-  if (loading)
-    return (
-      <Box py={10} textAlign="center">
-        <CircularProgress />
-      </Box>
-    );
-
-  if (!loading && videos.length === 0) {
-  return (
-    <Box
-      sx={{
-        py: 10,
-        textAlign: "center",
-      }}
-    >
-      <Typography variant="h5" fontWeight={600} gutterBottom>
-        😔 Unable to load videos
-      </Typography>
-
-      <Typography color="text.secondary">
-        Something went wrong. Please try again later.
-      </Typography>
-
-      <Button
-        variant="contained"
-        sx={{ mt: 3 }}
-        onClick={() => window.location.reload()}
-      >
-        Retry
-      </Button>
-    </Box>
-  );
+interface LatestVideosProps {
+  videos: YoutubeVideo[];
 }
- 
+
+const SITE_URL = "https://www.malenaadu.in";
+const PAGE_URL = `${SITE_URL}/latest-videos`;
+const DEFAULT_DESCRIPTION =
+  "Watch the latest Malenadu travel videos, nature stories, hidden places, and culture updates from Malenaadu.";
+const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
+
+function getVideoSchema(videos: YoutubeVideo[]) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": videos.map((video) => {
+      const thumbnail =
+        video.snippet.thumbnails.high?.url ||
+        video.snippet.thumbnails.medium?.url ||
+        video.snippet.thumbnails.default?.url;
+
+      return {
+        "@type": "VideoObject",
+        name: video.snippet.title,
+        description: video.snippet.description || DEFAULT_DESCRIPTION,
+        thumbnailUrl: thumbnail ? [thumbnail] : [DEFAULT_IMAGE],
+        uploadDate: video.snippet.publishedAt,
+        embedUrl: `https://www.youtube.com/embed/${video.id.videoId}`,
+        contentUrl: `https://www.youtube.com/watch?v=${video.id.videoId}`,
+        publisher: {
+          "@type": "Organization",
+          name: "Malenaadu",
+          url: SITE_URL,
+          logo: {
+            "@type": "ImageObject",
+            url: DEFAULT_IMAGE,
+          },
+        },
+      };
+    }),
+  };
+}
+
+export default function LatestVideos({ videos }: LatestVideosProps) {
+  const videoSchema = getVideoSchema(videos);
+
+  if (videos.length === 0) {
+    return (
+      <>
+        <Head>
+          <title>Latest Malenadu Travel Videos | Malenaadu</title>
+          <meta name="description" content={DEFAULT_DESCRIPTION} />
+          <link rel="canonical" href={PAGE_URL} />
+          <meta
+            property="og:title"
+            content="Latest Malenadu Travel Videos | Malenaadu"
+          />
+          <meta property="og:description" content={DEFAULT_DESCRIPTION} />
+          <meta property="og:type" content="website" />
+          <meta property="og:url" content={PAGE_URL} />
+          <meta property="og:image" content={DEFAULT_IMAGE} />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta
+            name="twitter:title"
+            content="Latest Malenadu Travel Videos | Malenaadu"
+          />
+          <meta name="twitter:description" content={DEFAULT_DESCRIPTION} />
+          <meta name="twitter:image" content={DEFAULT_IMAGE} />
+        </Head>
+
+        <Box
+          sx={{
+            py: 10,
+            textAlign: "center",
+          }}
+        >
+          <Typography variant="h5" fontWeight={600} gutterBottom>
+            Unable to load videos
+          </Typography>
+
+          <Typography color="text.secondary">
+            Something went wrong. Please try again later.
+          </Typography>
+
+          <Button variant="contained" sx={{ mt: 3 }} href="/latest-videos">
+            Retry
+          </Button>
+        </Box>
+      </>
+    );
+  }
+
   return (
-    <Box
-      sx={{
-        py: 10,
-        background: "#F6FAF5",
-      }}
-    >
-      <Container maxWidth="lg">
+    <>
+      <Head>
+        <title>Latest Malenadu Travel Videos | Malenaadu</title>
+        <meta name="description" content={DEFAULT_DESCRIPTION} />
+        <link rel="canonical" href={PAGE_URL} />
+        <meta property="og:title" content="Latest Malenadu Travel Videos | Malenaadu" />
+        <meta property="og:description" content={DEFAULT_DESCRIPTION} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={PAGE_URL} />
+        <meta
+          property="og:image"
+          content={videos[0]?.snippet.thumbnails.high?.url || DEFAULT_IMAGE}
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Latest Malenadu Travel Videos | Malenaadu" />
+        <meta name="twitter:description" content={DEFAULT_DESCRIPTION} />
+        <meta
+          name="twitter:image"
+          content={videos[0]?.snippet.thumbnails.high?.url || DEFAULT_IMAGE}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
+        />
+      </Head>
+
+      <Box
+        sx={{
+          py: 10,
+          background: "#F6FAF5",
+        }}
+      >
+        <Container maxWidth="lg">
         <Typography
           variant="h3"
           textAlign="center"
@@ -313,7 +378,60 @@ export default function LatestVideos() {
             Visit My YouTube Channel
           </Button>
         </Box>
-      </Container>
-    </Box>
+        </Container>
+      </Box>
+    </>
   );
 }
+
+export const getServerSideProps: GetServerSideProps<
+  LatestVideosProps
+> = async () => {
+  try {
+    const apiKey = process.env.YOUTUBE_API_KEY;
+    const channelId = process.env.YOUTUBE_CHANNEL_ID;
+
+    if (!apiKey || !channelId) {
+      return {
+        props: {
+          videos: [],
+        },
+      };
+    }
+
+    const url =
+      `https://www.googleapis.com/youtube/v3/search` +
+      `?key=${apiKey}` +
+      `&channelId=${channelId}` +
+      `&part=snippet,id` +
+      `&order=date` +
+      `&maxResults=12` +
+      `&type=video`;
+
+    const response = await fetch(url);
+
+    if (!response.ok) {
+      return {
+        props: {
+          videos: [],
+        },
+      };
+    }
+
+    const data = await response.json();
+
+    return {
+      props: {
+        videos: data.items || [],
+      },
+    };
+  } catch (error) {
+    console.error(error);
+
+    return {
+      props: {
+        videos: [],
+      },
+    };
+  }
+};
