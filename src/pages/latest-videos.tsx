@@ -42,9 +42,11 @@ const SITE_URL = "https://www.malenaadu.in";
 const PAGE_URL = `${SITE_URL}/latest-videos`;
 const CHANNEL_URL =
   "https://www.youtube.com/channel/UCcixb1jlrPIQlrXs3t48whw?sub_confirmation=1";
-const PAGE_TITLE = "Latest Malenadu Travel Videos | Malenaadu";
+const PAGE_TITLE = "Malenaadu Info Adda Videos | Latest Malenadu Travel Videos";
 const DEFAULT_DESCRIPTION =
-  "Watch the latest Malenadu travel videos, nature stories, hidden places, and culture updates from Malenaadu.";
+  "Watch Malenaadu Info Adda videos with the latest Malenadu travel stories, nature updates, hidden places, culture, and local information from Malenaadu.";
+const SEO_KEYWORDS =
+  "Malenaadu Info Adda, Malenadu Info Adda, Malenaadu videos, Malenadu videos, Malenaadu travel videos, Malenadu information, Malenaadu tourist places, Malenadu nature stories";
 const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
 
 function getThumbnail(video: YoutubeVideo) {
@@ -90,8 +92,15 @@ function getSchema(videos: YoutubeVideo[]) {
       {
         "@type": "CollectionPage",
         name: PAGE_TITLE,
+        alternateName: [
+          "Malenaadu Info Adda",
+          "Malenadu Info Adda",
+          "Latest Malenaadu Videos",
+        ],
         description: DEFAULT_DESCRIPTION,
         url: PAGE_URL,
+        keywords: SEO_KEYWORDS,
+        inLanguage: "en-IN",
         mainEntity: {
           "@type": "ItemList",
           itemListElement: videos.map((video, index) => ({
@@ -116,6 +125,9 @@ export default function LatestVideos({ videos }: LatestVideosProps) {
       <Head>
         <title>{PAGE_TITLE}</title>
         <meta name="description" content={DEFAULT_DESCRIPTION} />
+        <meta name="keywords" content={SEO_KEYWORDS} />
+        <meta name="robots" content="index, follow" />
+        <meta name="author" content="Malenaadu" />
         <link rel="canonical" href={PAGE_URL} />
         <meta property="og:title" content={PAGE_TITLE} />
         <meta property="og:description" content={DEFAULT_DESCRIPTION} />
@@ -153,11 +165,13 @@ export default function LatestVideos({ videos }: LatestVideosProps) {
             fontWeight={700}
             gutterBottom
           >
-            Latest Videos
+            Malenaadu Info Adda Videos
           </Typography>
 
           <Typography textAlign="center" color="text.secondary" mb={6}>
-            Watch the latest Malenaadu stories directly on this page.
+            Watch the latest Malenaadu Info Adda videos, Malenadu travel
+            stories, nature updates, hidden places, and local information
+            directly on this page.
           </Typography>
 
           {videos.length === 0 ? (
