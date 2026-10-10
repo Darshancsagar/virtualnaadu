@@ -13,6 +13,8 @@ const Footer = () => {
   const footerLinks = [
     { label: "Places", href: "/places" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Heritage Archive", href: "/heritage-archive" },
+    { label: "Latest Videos", href: "/latest-videos" },
     { label: "Contact", href: "/contact" },
     { label: "Home", href: "/" },
   ];
