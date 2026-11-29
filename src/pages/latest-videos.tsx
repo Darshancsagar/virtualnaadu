@@ -330,7 +330,7 @@ export default function LatestVideos({ videos }: LatestVideosProps) {
                 },
               }}
             >
-              Visit My YouTube Channel
+              Visit Our YouTube Channel
             </Button>
           </Box>
         </Container>
