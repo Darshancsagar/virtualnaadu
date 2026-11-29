@@ -111,7 +111,7 @@ export default function HomePage() {
           >
             <Chip
               icon={<ExploreIcon />}
-              label="Discover Malenadu"
+              label="Malenadu Info Adda"
               sx={{
                 backgroundColor: "#A5D6A7",
                 color: "#1B5E20",
@@ -124,14 +124,14 @@ export default function HomePage() {
               variant="h2"
               className="font-bold mb-4 text-4xl sm:text-5xl md:text-7xl text-white drop-shadow-2xl leading-tight"
             >
-              Welcome to <span className="text-green-200">Malenaadu</span>
+              Explore <span className="text-green-200">Malenadu</span> with Malenadu Info Adda
             </Typography>
             <Typography
               variant="h6"
               className="mb-8 text-lg sm:text-xl md:text-2xl text-gray-200 drop-shadow-lg max-w-3xl mx-auto"
             >
-              Discover the green heart of Karnataka — Malenadu's hidden gems,
-              waterfalls, and breathtaking landscapes await you.
+              Practical travel inspiration for Karnataka's green heart — waterfalls,
+              heritage, scenic drives and places worth planning for.
             </Typography>
           </motion.div>
 
@@ -163,7 +163,7 @@ export default function HomePage() {
                 Explore Places
               </Button>
             </Link>
-            <Link href="/gallery" style={{ textDecoration: "none" }}>
+            <Link href="/trip-planner" style={{ textDecoration: "none" }}>
               <Button
                 variant="outlined"
                 sx={{
@@ -183,7 +183,7 @@ export default function HomePage() {
                   },
                 }}
               >
-                View Gallery
+                Plan Your Trip
               </Button>
             </Link>
           </motion.div>

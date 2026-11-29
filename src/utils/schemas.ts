@@ -4,6 +4,7 @@ export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Malenaadu",
+  alternateName: ["Malenadu Info Adda", "Malenaadu Info Adda"],
   description:
     "Malenaadu - Explore the hidden gems, waterfalls, temples, and scenic spots of Malenadu region in Karnataka.",
   url: "https://www.malenaadu.in",
@@ -18,6 +19,24 @@ export const organizationSchema = {
     "https://www.instagram.com/malenaadu_info_adda?igsh=Zmlz0G5iNm9ueHRv",
     "https://www.twitter.com/virtualnaadu",
   ],
+};
+
+export const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Malenaadu",
+  alternateName: ["Malenadu Info Adda", "Malenaadu Info Adda"],
+  url: "https://www.malenaadu.in",
+  description:
+    "Malenadu Info Adda offers Karnataka travel guides, destination ideas, heritage stories, and Malenadu videos.",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: "https://www.malenaadu.in/places?search={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  },
 };
 
 export const localBusinessSchema = {

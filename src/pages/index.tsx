@@ -3,7 +3,7 @@ import Script from "next/script";
 import Navbar from "@/components/Navbar";
 import HomePage from "@/components/HomePage";
 import Footer from "@/components/Footer";
-import { organizationSchema, localBusinessSchema, breadcrumbSchema } from "@/utils/schemas";
+import { organizationSchema, localBusinessSchema, breadcrumbSchema, websiteSchema } from "@/utils/schemas";
 
 export default function Home() {
   const breadcrumbs = breadcrumbSchema([
@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Top Tourist Places in Malenadu | Malenaadu</title>
+        <title>Malenadu Info Adda | Karnataka Travel Guides & Places</title>
         <Script
           id="organization-schema"
           type="application/ld+json"
@@ -25,6 +25,11 @@ export default function Home() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
         <Script
+          id="website-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <Script
           id="breadcrumb-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }}
@@ -32,26 +37,26 @@ export default function Home() {
         <meta name="google-site-verification" content="Re11hYAbsP5ClYwY4cVhtQYREcF7Eni7oodXbgiqfRo" />
         <meta
           name="description"
-          content="Explore the hidden gems, waterfalls, temples, and scenic spots of Malenadu - curated by Malenaadu. Discover places to visit near the Western Ghats. Find detailed travel guides, best times to visit, and accommodation options for 13 top tourist destinations."
+          content="Malenadu Info Adda is your guide to Karnataka's Malenadu region: waterfalls, temples, trekking, heritage stories, travel ideas and places to visit in the Western Ghats."
         />
-        <meta name="keywords" content="Malenadu, Karnataka Tourism, Hill Stations, Waterfalls, Trekking in Western Ghats, Chikmagalur, Agumbe, Kudremukh, Coorg, Jog Falls, Malenaadu, Tourist Places in Karnataka, Malnad Road Trip, Travel Guide" />
+        <meta name="keywords" content="Malenadu Info Adda, Malenaadu Info Adda, Malenadu, Karnataka Tourism, Hill Stations, Waterfalls, Trekking in Western Ghats, Chikmagalur, Agumbe, Kudremukh, Coorg, Jog Falls, Tourist Places in Karnataka, Malnad Road Trip, Travel Guide" />
         <meta name="robots" content="index, follow" />
         <meta name="author" content="Malenaadu" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="charset" content="UTF-8" />
         <meta name="language" content="English" />
         <meta name="google-site-verification" content="LvDheSWSRWD8zobm_SNg4V6LjkwuLm0XgMUNpjuMcq8" />
-        <meta property="og:title" content="Top Tourist Places in Malenadu | Malenaadu" />
+        <meta property="og:title" content="Malenadu Info Adda | Karnataka Travel Guides & Places" />
         <meta
           property="og:description"
-          content="Discover unexplored tourist spots in the Malenadu region including waterfalls, hills, and cultural sites with detailed travel information."
+          content="Discover Malenadu's waterfalls, hills, heritage and travel ideas with Malenadu Info Adda."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.malenaadu.in" />
         <meta property="og:image" content="/images/malenadu-og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Top Tourist Places in Malenadu | Malenaadu" />
-        <meta name="twitter:description" content="Explore beautiful tourist destinations in Malenadu with guides and travel information" />
+        <meta name="twitter:title" content="Malenadu Info Adda | Karnataka Travel Guides & Places" />
+        <meta name="twitter:description" content="Explore Malenadu's destinations, heritage and travel ideas in Karnataka." />
       </Head>
       <HomePage />
       <Footer/>

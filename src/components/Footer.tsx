@@ -33,7 +33,7 @@ const Footer = () => {
             >
               <Box className="mb-4">
                 <Typography variant="h5" className="font-bold text-white mb-2 flex items-center gap-2">
-                  🌿 Malenaadu
+                  🌿 Malenaadu Info Adda
                 </Typography>
                 <Typography variant="body2" className="text-gray-400 leading-relaxed">
                   Explore the beauty, culture, and nature of Malenadu virtually — one place at a time.
