@@ -66,7 +66,7 @@ const archiveSchema = {
       "@type": "ListItem",
       position: index + 1,
       name: item.title,
-      url: `${PAGE_URL}#${item.slug}`,
+      url: SITE_URL + "/heritage/" + item.slug,
     })),
   },
 };
@@ -251,7 +251,9 @@ export default function HeritageArchive() {
                     </Stack>
 
                     <Typography variant="h5" component="h2" fontWeight={800}>
-                      {item.title}
+                      <Link href={"/heritage/" + item.slug} style={{ color: "inherit", textDecoration: "none" }}>
+                        {item.title}
+                      </Link>
                     </Typography>
                     <Typography
                       variant="h6"
@@ -323,14 +325,14 @@ export default function HeritageArchive() {
                       </Typography>
                     </Box>
 
-                    <Button
-                      component={Link}
-                      href={item.relatedDocumentary.url}
-                      startIcon={<PlayCircleFilledIcon />}
-                      sx={{ mt: 3, fontWeight: 800 }}
-                    >
-                      Related documentary: {item.relatedDocumentary.title}
-                    </Button>
+                    <Stack direction="row" gap={1} flexWrap="wrap" sx={{ mt: 3 }}>
+                      <Button component={Link} href={"/heritage/" + item.slug} variant="contained" sx={{ fontWeight: 800 }}>
+                        Read guide
+                      </Button>
+                      <Button component={Link} href={item.relatedDocumentary.url} startIcon={<PlayCircleFilledIcon />} sx={{ fontWeight: 800 }}>
+                        Documentary
+                      </Button>
+                    </Stack>
                   </CardContent>
                 </Card>
               </Grid>

@@ -10,6 +10,10 @@ export interface HeritageArchiveItem {
   kannadaTitle: string;
   category: HeritageCategory;
   summary: string;
+  /** Search-result copy: each entry targets one clear visitor question. */
+  seoTitle: string;
+  seoDescription: string;
+  introduction: string;
   kannadaSummary: string;
   topics: string[];
   relatedDocumentary: {
@@ -35,6 +39,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "History",
     summary:
       "A documentary-backed archive entry for the Keladi rulers, important locations, rulers, forts, temples, and further reading.",
+    seoTitle: "Keladi Nayakas History: Temples, Forts & Legacy | Malenaadu",
+    seoDescription:
+      "Discover the Keladi Nayakas of Karnataka: their links to Ikkeri, temples, forts and Malenadu history. Explore a bilingual guide and documentary resources.",
+    introduction:
+      "Start here to understand the Keladi Nayakas through the places and heritage traces visitors can still explore in Malenadu, including Ikkeri, temples and forts.",
     kannadaSummary:
       "ಕೆಳದಿ ಅರಸರು, ಪ್ರಮುಖ ಸ್ಥಳಗಳು, ಕೋಟೆಗಳು, ದೇವಾಲಯಗಳು ಮತ್ತು ಹೆಚ್ಚಿನ ಓದಿಗಾಗಿ ರೂಪಿಸಿದ ಜ್ಞಾನ ಸಂಗ್ರಹ.",
     topics: ["Keladi", "Ikkeri", "Nayakas", "temples", "forts"],
@@ -60,6 +69,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "History",
     summary:
       "A place-based archive for connecting Ikkeri, Keladi, nearby temples, rulers, and regional political history.",
+    seoTitle: "Ikkeri and Keladi: History, Temples & Heritage Guide",
+    seoDescription:
+      "Plan a deeper visit to Ikkeri and Keladi in Karnataka with context on temples, rulers and the heritage sites that shape Malenadu's history.",
+    introduction:
+      "This guide connects Ikkeri and Keladi for travellers and history readers who want to see the temples and regional stories as part of one heritage route.",
     kannadaSummary:
       "ಇಕ್ಕೇರಿ, ಕೆಳದಿ, ಸಮೀಪದ ದೇವಾಲಯಗಳು ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಇತಿಹಾಸವನ್ನು ಸಂಪರ್ಕಿಸುವ ಸ್ಥಳಾಧಾರಿತ ಸಂಗ್ರಹ.",
     topics: ["Ikkeri", "Keladi", "temples", "heritage route"],
@@ -85,6 +99,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "History",
     summary:
       "A fort archive entry for documenting the route, architecture, rulers, historical layers, and present-day visitor context.",
+    seoTitle: "Kavaledurga Fort Guide: Trek, History & Heritage | Malenaadu",
+    seoDescription:
+      "Explore Kavaledurga Fort in Karnataka with context on its trek, architecture, rulers and heritage. Find a clear starting point for your visit.",
+    introduction:
+      "Kavaledurga Fort brings together a heritage walk, a trek and a layered regional history. Use this entry as a starting point before planning a visit.",
     kannadaSummary:
       "ಕೋಟೆಯ ದಾರಿ, ವಾಸ್ತುಶಿಲ್ಪ, ಆಡಳಿತಗಾರರು, ಇತಿಹಾಸದ ಹಂತಗಳು ಮತ್ತು ಇಂದಿನ ಭೇಟಿದಾರರ ಮಾಹಿತಿಗಾಗಿ ಸಂಗ್ರಹ.",
     topics: ["Kavaledurga", "fort", "trek", "heritage"],
@@ -110,6 +129,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "Engineering and development",
     summary:
       "A development archive for explaining the dam, Sharavathi basin context, power generation, displacement history, and regional impact.",
+    seoTitle: "Linganamakki Dam: Sharavathi History & Hydropower Guide",
+    seoDescription:
+      "Learn about Linganamakki Dam, the Sharavathi basin and Karnataka hydropower history. Explore the project's regional context and documentary resources.",
+    introduction:
+      "Linganamakki Dam is central to the Sharavathi basin story. This entry brings together its engineering purpose, regional impact and historical context.",
     kannadaSummary:
       "ಅಣೆಕಟ್ಟು, ಶರಾವತಿ ನದಿ ಪ್ರದೇಶ, ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆ, ಸ್ಥಳಾಂತರ ಇತಿಹಾಸ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಪರಿಣಾಮಗಳ ವಿವರಣೆ.",
     topics: ["Linganamakki", "Sharavathi", "dam", "hydroelectricity"],
@@ -135,6 +159,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "Engineering and development",
     summary:
       "An archive for regional electricity generation, water systems, engineering milestones, and Karnataka's development story.",
+    seoTitle: "Sharavathi Hydroelectric Project: Karnataka History Guide",
+    seoDescription:
+      "Understand the Sharavathi Hydroelectric Project: water systems, power generation and its place in Karnataka's development story.",
+    introduction:
+      "Explore the Sharavathi Hydroelectric Project through the water systems, engineering milestones and development questions that make it important to Karnataka.",
     kannadaSummary:
       "ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆ, ನೀರಿನ ವ್ಯವಸ್ಥೆಗಳು, ಎಂಜಿನಿಯರಿಂಗ್ ಮೈಲುಗಲ್ಲುಗಳು ಮತ್ತು ಕರ್ನಾಟಕದ ಅಭಿವೃದ್ಧಿ ಕಥೆಗಾಗಿ ಸಂಗ್ರಹ.",
     topics: ["Sharavathi", "hydroelectric project", "power generation"],
@@ -160,6 +189,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "Geography and nature",
     summary:
       "A nature and geography archive entry connecting the falls, river system, rainfall, tourism, and regional identity.",
+    seoTitle: "Jog Falls and Sharavathi River: History & Travel Context",
+    seoDescription:
+      "Discover how Jog Falls and the Sharavathi River shape Malenadu through rainfall, geography, tourism and local identity. Read the bilingual guide.",
+    introduction:
+      "Jog Falls is best understood alongside the Sharavathi River, seasonal rainfall and the wider Malenadu landscape. This guide provides that context.",
     kannadaSummary:
       "ಜಲಪಾತ, ನದಿ ವ್ಯವಸ್ಥೆ, ಮಳೆ, ಪ್ರವಾಸೋದ್ಯಮ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಗುರುತನ್ನು ಸಂಪರ್ಕಿಸುವ ಭೂಗೋಳ ಸಂಗ್ರಹ.",
     topics: ["Jog Falls", "Sharavathi", "waterfalls", "rainfall"],
@@ -185,6 +219,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "Culture and economy",
     summary:
       "An economy and culture archive for areca nut cultivation, coffee plantations, trade networks, festivals, and changing livelihoods.",
+    seoTitle: "Malenadu Areca and Coffee: Culture, Farming & Economy",
+    seoDescription:
+      "Explore how areca nut cultivation and coffee plantations influence Malenadu culture, trade, traditions and livelihoods in Karnataka.",
+    introduction:
+      "Areca and coffee are more than crops in Malenadu. This entry explores their connection to plantations, trade, traditions and changing livelihoods.",
     kannadaSummary:
       "ಅಡಿಕೆ ಕೃಷಿ, ಕಾಫಿ ತೋಟಗಳು, ವ್ಯಾಪಾರ, ಹಬ್ಬಗಳು ಮತ್ತು ಬದಲಾಗುತ್ತಿರುವ ಜೀವನೋಪಾಯಗಳ ಸಂಗ್ರಹ.",
     topics: ["areca nut", "coffee", "trade", "plantations", "traditions"],
@@ -210,6 +249,11 @@ export const heritageArchiveItems: HeritageArchiveItem[] = [
     category: "Geography and nature",
     summary:
       "A geography archive for explaining rainfall patterns, forests, rivers, waterfalls, and biodiversity in the Malenadu landscape.",
+    seoTitle: "Malenadu Western Ghats: Rainfall, Forests & Biodiversity",
+    seoDescription:
+      "Learn why the Western Ghats make Malenadu unique: rainfall, forests, rivers, waterfalls and biodiversity in Karnataka's green heartland.",
+    introduction:
+      "The Western Ghats explain much of what visitors experience in Malenadu: heavy rainfall, forested hills, rivers, waterfalls and rich biodiversity.",
     kannadaSummary:
       "ಮಲೆನಾಡಿನ ಮಳೆ ಮಾದರಿ, ಕಾಡು, ನದಿಗಳು, ಜಲಪಾತಗಳು ಮತ್ತು ಜೀವವೈವಿಧ್ಯವನ್ನು ವಿವರಿಸುವ ಭೂಗೋಳ ಸಂಗ್ರಹ.",
     topics: ["Western Ghats", "rainfall", "forests", "biodiversity"],
