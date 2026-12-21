@@ -1,4 +1,5 @@
 // JSON-LD Schema utilities for SEO
+import { topPlacesToVisit } from "@/data/topPlacesToVisit";
 
 export const organizationSchema = {
   "@context": "https://schema.org",
@@ -44,8 +45,8 @@ export const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Malenaadu",
   description:
-    "Tourism information and travel guides for Malenadu region with 13+ tourist destinations including waterfalls, hill stations, temples, and trekking spots.",
-  image: "https://www.malenaadu.in/images/malenadu-tourism.jpg",
+    `Tourism information and travel guides for Malenadu region with ${topPlacesToVisit.length}+ tourist destinations including waterfalls, hill stations, temples, and trekking spots.`,
+  image: "https://www.malenaadu.in/imageForProject/malenaadu-hero.png",
   url: "https://www.malenaadu.in",
   telephone: "+91-XXXXXXXXXX",
   email: "everyinformation11@gmail.com",

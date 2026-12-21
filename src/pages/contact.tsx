@@ -27,9 +27,20 @@ export default function Contact() {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = async (e: any) => {
+  // No server-side mail sender exists yet, so open the visitor's email app
+  // with the message pre-filled instead of pretending it was sent.
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // TODO: Implement actual email sending
+    const subject = formData.subject.trim() || "Website enquiry";
+    const body = [
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      "",
+      formData.message,
+    ].join("\n");
+    window.location.href = `mailto:everyinformation11@gmail.com?subject=${encodeURIComponent(
+      subject
+    )}&body=${encodeURIComponent(body)}`;
     setIsSubmitted(true);
     setTimeout(() => {
       setFormData({ name: "", email: "", subject: "", message: "" });
@@ -180,7 +191,7 @@ export default function Contact() {
                         Thank You!
                       </Typography>
                       <Typography variant="body2" color="text.secondary" className="mt-2">
-                        We've received your message. We'll get back to you soon!
+                        Your email app should open with your message ready to send. If it didn't, email us at everyinformation11@gmail.com.
                       </Typography>
                     </motion.div>
                   ) : (

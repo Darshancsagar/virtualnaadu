@@ -63,12 +63,38 @@ const weatherText = (code: number) => {
 
 export default function WeatherCard({ lat, lon }: Props) {
   const [weather, setWeather] = useState<WeatherData | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
+    let cancelled = false;
+    setWeather(null);
+    setFailed(false);
+
     fetch(`/api/weather?lat=${lat}&lon=${lon}`)
-      .then((r) => r.json())
-      .then(setWeather);
+      .then(async (r) => {
+        const data = await r.json();
+        if (!r.ok || !data?.current || !data?.daily) {
+          throw new Error(data?.error || "Weather unavailable");
+        }
+        if (!cancelled) setWeather(data as WeatherData);
+      })
+      .catch(() => {
+        if (!cancelled) setFailed(true);
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, [lat, lon]);
+
+  if (failed)
+    return (
+      <Box textAlign="center" py={8}>
+        <Typography color="text.secondary">
+          Weather information is unavailable right now. Please try again later.
+        </Typography>
+      </Box>
+    );
 
   if (!weather)
     return (

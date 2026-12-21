@@ -1,6 +1,5 @@
 import Head from "next/head";
 import Script from "next/script";
-import Navbar from "@/components/Navbar";
 import HomePage from "@/components/HomePage";
 import Footer from "@/components/Footer";
 import { organizationSchema, localBusinessSchema, breadcrumbSchema, websiteSchema } from "@/utils/schemas";
@@ -53,7 +52,7 @@ export default function Home() {
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.malenaadu.in" />
-        <meta property="og:image" content="/images/malenadu-og-image.jpg" />
+        <meta property="og:image" content="https://www.malenaadu.in/imageForProject/malenaadu-hero.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Malenadu Info Adda | Karnataka Travel Guides & Places" />
         <meta name="twitter:description" content="Explore Malenadu's destinations, heritage and travel ideas in Karnataka." />

@@ -62,9 +62,9 @@ export default function Places() {
   };
   const collectionSchema = collectionPageSchema({
     name: "Tourist Places in Malenadu",
-    description: "Explore top 13 tourist places in Malenadu including Jog Falls, Coorg, Chikmagalur, Kudremukh, and more.",
+    description: `Explore ${topPlacesToVisit.length} tourist places in Malenadu including Jog Falls, Coorg, Chikmagalur, Kudremukh, and more.`,
     url: "https://www.malenaadu.in/places",
-    image: "https://www.malenaadu.in/images/malenadu-places.jpg",
+    image: "https://www.malenaadu.in/imageForProject/malenaadu-hero.png",
     numberOfItems: topPlacesToVisit.length,
   });
 
@@ -89,7 +89,7 @@ export default function Places() {
         />
         <meta
           name="description"
-          content="Explore top 13 tourist places in Malenadu - Jog Falls, Agumbe, Kudremukh, Coorg, Dandeli & more. Get detailed information, directions, and travel guides."
+          content={`Explore ${topPlacesToVisit.length} tourist places in Malenadu - Jog Falls, Agumbe, Kudremukh, Coorg, Sakrebyle & more. Get detailed information, directions, and travel guides.`}
         />
         <meta 
           name="keywords" 
@@ -100,7 +100,7 @@ export default function Places() {
         <meta property="og:title" content="Places to Visit in Malenadu | Malenaadu" />
         <meta
           property="og:description"
-          content="Discover 13 must-visit places in Malenadu region with detailed information about attractions, activities, and travel guides."
+          content={`Discover ${topPlacesToVisit.length} must-visit places in Malenadu region with detailed information about attractions, activities, and travel guides.`}
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.malenaadu.in/places" />
@@ -127,7 +127,7 @@ export default function Places() {
             <Typography variant="h6" className="text-center mx-auto">
               {search || tag
                 ? `Showing ${filteredPlaces.length} place${filteredPlaces.length !== 1 ? "s" : ""} ${search ? `matching "${search}"` : `"${tag}" places`}`
-                : "Discover 13 spectacular destinations across Karnataka's Western Ghats region"}
+                : `Discover ${topPlacesToVisit.length} spectacular destinations across Karnataka's Western Ghats region`}
             </Typography>
           </motion.div>
         </Container>

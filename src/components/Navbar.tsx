@@ -91,7 +91,6 @@ export default function Navbar() {
             <ListItem 
               component={Link}
               href={item.href ?? (item.label === "Home" ? "/" : `/${item.label.toLowerCase()}`)}
-              button 
               sx={{
                 my: 1,
                 borderRadius: 2,
@@ -125,7 +124,7 @@ export default function Navbar() {
 
       <Box sx={{ mt: 4, pt: 2, borderTop: "1px solid rgba(255,255,255,0.2)" }}>
         <Typography variant="caption" sx={{ color: "rgba(255,255,255,0.7)" }}>
-          © 2026 Malenaadu. All rights reserved.
+          © {new Date().getFullYear()} Malenaadu. All rights reserved.
         </Typography>
       </Box>
     </Box>

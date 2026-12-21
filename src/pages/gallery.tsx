@@ -12,7 +12,7 @@ export default function Gallery() {
     name: "Malenadu Photo Gallery",
     description: "Browse stunning photo gallery of Malenadu - beautiful waterfalls, scenic viewpoints, temples, and natural landscapes.",
     url: "https://www.malenaadu.in/gallery",
-    image: "https://www.malenaadu.in/images/gallery-cover.jpg",
+    image: "https://www.malenaadu.in/imageForProject/malenaadu-hero.png",
     numberOfItems: imageGallery.length,
   });
 

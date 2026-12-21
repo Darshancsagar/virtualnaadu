@@ -224,7 +224,7 @@ export default function HomePage() {
                   placeholder="Search Places..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  onKeyPress={handleSearchKeyPress}
+                  onKeyDown={handleSearchKeyPress}
                   variant="outlined"
                   sx={{
                     "& .MuiOutlinedInput-root": {
