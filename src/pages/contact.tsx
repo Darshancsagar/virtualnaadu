@@ -79,7 +79,7 @@ export default function Contact() {
       {/* Hero Section */}
       <Box
         sx={{
-          background: "linear-gradient(135deg, #6A1B9A 0%, #4A148C 100%)",
+          background: "linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%)",
           color: "white",
           py: 8,
           textAlign: "center",
@@ -120,12 +120,12 @@ export default function Contact() {
                 <Card
                   className="hover:shadow-lg transition-all"
                   sx={{
-                    background: "linear-gradient(135deg, #F3E5F5 0%, #FCE4EC 100%)",
-                    borderLeft: "4px solid #6A1B9A",
+                    background: "linear-gradient(135deg, #FFF8E1 0%, #F1F8E9 100%)",
+                    borderLeft: "4px solid #2E7D32",
                   }}
                 >
                   <CardContent className="flex items-start gap-4">
-                    <Email className="text-purple-600 mt-1" />
+                    <Email className="text-green-700 mt-1" />
                     <Box>
                       <Typography variant="h6" className="font-semibold">
                         Email
@@ -246,13 +246,13 @@ export default function Contact() {
                           variant="contained"
                           startIcon={<Send />}
                           sx={{
-                            background: "linear-gradient(135deg, #6A1B9A 0%, #4A148C 100%)",
+                            background: "linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%)",
                             py: 1.5,
                             fontWeight: 600,
                             textTransform: "none",
                             fontSize: "1rem",
                             "&:hover": {
-                              background: "linear-gradient(135deg, #7E57C2 0%, #6A1B9A 100%)",
+                              background: "linear-gradient(135deg, #43A047 0%, #2E7D32 100%)",
                             },
                           }}
                         >

@@ -371,7 +371,7 @@ export default function HomePage() {
           transition={{ duration: 0.6 }}
         >
           <Box className="text-center mb-12">
-            <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full mb-4">
+            <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-green-500 to-green-700 rounded-full mb-4">
               <LocalActivityIcon sx={{ color: "white", fontSize: 32 }} />
             </Box>
             <Typography
@@ -481,7 +481,7 @@ export default function HomePage() {
             transition={{ duration: 0.6 }}
           >
             <Box className="text-center mb-12">
-              <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mb-4">
+              <Box className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full mb-4">
                 <ImageIcon sx={{ color: "white", fontSize: 32 }} />
               </Box>
               <Typography

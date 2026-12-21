@@ -1,22 +1,23 @@
 import { createTheme } from "@mui/material/styles";
+import { brand } from "./src/styles/brand";
 
 const theme = createTheme({
   palette: {
     primary: {
-      main: "#2E7D32",
-      dark: "#1B5E20",
+      main: brand.primary,
+      dark: brand.primaryDark,
       light: "#66BB6A",
     },
     secondary: {
-      main: "#F9A825",
+      main: brand.accent,
     },
     background: {
-      default: "#F6FAF5",
-      paper: "#FFFFFF",
+      default: brand.primarySurface,
+      paper: brand.surface,
     },
     text: {
-      primary: "#1F2933",
-      secondary: "#4B5563",
+      primary: brand.text,
+      secondary: brand.textMuted,
     },
   },
 });

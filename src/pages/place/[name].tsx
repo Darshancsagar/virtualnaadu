@@ -377,9 +377,9 @@ const decodedName = decodeURIComponent(name as string);
                   transition={{ duration: 0.5, delay: 0.1 }}
                 >
                   <Card
-                    className="h-full hover:shadow-2xl transition-all duration-300 border-l-4 border-l-blue-500 cursor-pointer transform hover:scale-105"
+                    className="h-full hover:shadow-2xl transition-all duration-300 border-l-4 border-l-green-600 cursor-pointer transform hover:scale-105"
                     sx={{
-                      background: "linear-gradient(135deg, #E3F2FD 0%, #FFFFFF 100%)",
+                      background: "linear-gradient(135deg, #E8F5E9 0%, #FFFFFF 100%)",
                       borderRadius: 2,
                     }}
                   >
@@ -387,19 +387,19 @@ const decodedName = decodeURIComponent(name as string);
                       <Box className="flex items-start gap-3">
                         <Box
                           sx={{
-                            backgroundColor: "#E3F2FD",
+                            backgroundColor: "#E8F5E9",
                             borderRadius: 2,
                             padding: 1,
                           }}
                         >
                           <CalendarTodayIcon
-                            sx={{ color: "#1565C0", fontSize: 28 }}
+                            sx={{ color: "#2E7D32", fontSize: 28 }}
                           />
                         </Box>
                         <Box>
                           <Typography
                             variant="subtitle2"
-                            className="font-bold text-blue-800"
+                            className="font-bold text-green-800"
                           >
                             Best Time to Visit
                           </Typography>
@@ -432,32 +432,32 @@ const decodedName = decodeURIComponent(name as string);
               className="mb-8"
             >
               <Card
-                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-purple-500"
+                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-amber-500"
                 sx={{
-                  background: "linear-gradient(135deg, #F3E5F5 0%, #FFFFFF 100%)",
+                  background: "linear-gradient(135deg, #FFF8E1 0%, #FFFFFF 100%)",
                 }}
               >
                 <CardContent>
                   <Box className="flex items-start gap-3">
                     <Box
                       sx={{
-                        backgroundColor: "#F3E5F5",
+                        backgroundColor: "#FFF8E1",
                         borderRadius: 2,
                         padding: 1,
                       }}
                     >
                       <DirectionsIcon
-                        sx={{ color: "#6A1B9A", fontSize: 28 }}
+                        sx={{ color: "#2E7D32", fontSize: 28 }}
                       />
                     </Box>
                     <Box className="w-full">
                       <Typography
                         variant="h6"
-                        className="font-bold text-purple-800 mb-2"
+                        className="font-bold text-amber-800 mb-2"
                       >
                         How to Reach
                       </Typography>
-                      <Divider sx={{ mb: 2, backgroundColor: "#CE93D8" }} />
+                      <Divider sx={{ mb: 2, backgroundColor: "#A5D6A7" }} />
                       <Typography variant="body2" color="text.secondary">
                         {detail.howToReach}
                       </Typography>
@@ -643,14 +643,14 @@ const decodedName = decodeURIComponent(name as string);
               <Card
                 className="hover:shadow-2xl transition-all duration-300 sticky top-24 border-t-4 border-t-cyan-500"
                 sx={{
-                  background: "linear-gradient(135deg, #E0F2F1 0%, #FFFFFF 100%)",
+                  background: "linear-gradient(135deg, #E8F5E9 0%, #FFFFFF 100%)",
                 }}
               >
                 <CardContent>
                   <Box className="flex items-start gap-3">
                     <Box
                       sx={{
-                        backgroundColor: "#E0F2F1",
+                        backgroundColor: "#E8F5E9",
                         borderRadius: 2,
                         padding: 1,
                       }}
@@ -683,32 +683,32 @@ const decodedName = decodeURIComponent(name as string);
               className="mb-6"
             >
               <Card
-                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-indigo-500"
+                className="hover:shadow-2xl transition-all duration-300 border-t-4 border-t-green-500"
                 sx={{
-                  background: "linear-gradient(135deg, #F3E5F5 0%, #FFFFFF 100%)",
+                  background: "linear-gradient(135deg, #FFF8E1 0%, #FFFFFF 100%)",
                 }}
               >
                 <CardContent>
                   <Box className="flex items-start gap-3">
                     <Box
                       sx={{
-                        backgroundColor: "#F3E5F5",
+                        backgroundColor: "#FFF8E1",
                         borderRadius: 2,
                         padding: 1,
                       }}
                     >
                       <LocalOfferIcon
-                        sx={{ color: "#4A148C", fontSize: 28 }}
+                        sx={{ color: "#1B5E20", fontSize: 28 }}
                       />
                     </Box>
                     <Box className="w-full">
                       <Typography
                         variant="h6"
-                        className="font-bold text-indigo-800 mb-2"
+                        className="font-bold text-green-800 mb-2"
                       >
                         Entry & Fees
                       </Typography>
-                      <Divider sx={{ mb: 2, backgroundColor: "#CE93D8" }} />
+                      <Divider sx={{ mb: 2, backgroundColor: "#A5D6A7" }} />
                       <Typography variant="body2" color="text.secondary">
                         {detail.entryFee}
                       </Typography>
@@ -751,7 +751,7 @@ const decodedName = decodeURIComponent(name as string);
                 fullWidth
                 variant="contained"
                 sx={{
-                  background: "linear-gradient(135deg, #1976D2 0%, #1565C0 100%)",
+                  background: "linear-gradient(135deg, #2E7D32 0%, #2E7D32 100%)",
                   color: "white",
                   padding: "14px",
                   fontSize: "16px",

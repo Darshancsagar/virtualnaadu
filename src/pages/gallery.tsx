@@ -58,7 +58,7 @@ export default function Gallery() {
       {/* Hero Section */}
       <Box
         sx={{
-          background: "linear-gradient(135deg, #1565C0 0%, #0D47A1 100%)",
+          background: "linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%)",
           color: "white",
           py: 8,
           textAlign: "center",
