@@ -1,0 +1,14 @@
+{
+  "name": "Malenaadu Info Adda",
+  "short_name": "Malenaadu",
+  "description": "Explore Karnataka's Malenadu region: waterfalls, temples, trekking, heritage and travel ideas. Works offline for pages you have visited.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6FAF5",
+  "theme_color": "#2E7D32",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -34,6 +34,7 @@ import RoomIcon from "@mui/icons-material/Room";
 import ShareIcon from "@mui/icons-material/Share";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
 import WeatherCard from "@/components/WeatherCard";
+import NearbyPlaces from "@/components/NearbyPlaces";
 
 const DEFAULT_PLACE_IMAGE = "/imageForProject/place-placeholder.svg";
 
@@ -771,98 +772,7 @@ const decodedName = decodeURIComponent(name as string);
         </Grid>
       </Container>
 
-      {/* Related Places Section */}
-      <Box className="bg-white/50 backdrop-blur-sm py-16 mt-8 border-t border-green-100">
-        <Container>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            <Typography
-              variant="h5"
-              className="font-bold text-green-800 mb-8 text-center"
-            >
-              🌿 Explore Other Nearby Places
-            </Typography>
-          </motion.div>
-          <Grid container spacing={4}>
-            {topPlacesToVisit
-              .slice(0, 3)
-              .filter((p) => p.name !== place.name)
-              .map((relatedPlace, idx) => (
-                <Grid item xs={12} sm={6} md={4} key={relatedPlace.name}>
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.5, delay: idx * 0.1 }}
-                    whileHover={{ y: -8 }}
-                  >
-                    <Card
-                      className="hover:shadow-2xl transition-all duration-300 cursor-pointer overflow-hidden border border-green-200"
-                      onClick={() =>
-                        router.push(`/place/${relatedPlace.name}`)
-                      }
-                      sx={{
-                        background: "linear-gradient(135deg, #F1F8E9 0%, #FFFFFF 100%)",
-                        borderRadius: 2,
-                      }}
-                    >
-                      <Box className="relative h-48 overflow-hidden group">
-                        <Box
-                          component="img"
-                          src={relatedPlace.image}
-                          alt={relatedPlace.name}
-                          sx={{
-                            height: "100%",
-                            width: "100%",
-                            objectFit: "cover",
-                            transition: "transform 0.3s ease",
-                            transform: "scale(1)",
-                            "&:hover": {
-                              transform: "scale(1.1)",
-                            },
-                          }}
-                        />
-                        <Box className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
-                      </Box>
-                      <CardContent>
-                        <Typography
-                          variant="h6"
-                          className="font-semibold text-green-700 mb-2"
-                        >
-                          {relatedPlace.name}
-                        </Typography>
-                        <Typography
-                          variant="body2"
-                          color="text.secondary"
-                          className="line-clamp-2"
-                        >
-                          {relatedPlace.description}
-                        </Typography>
-                        <Button
-                          size="small"
-                          sx={{
-                            color: "#2E7D32",
-                            marginTop: 1,
-                            fontWeight: 600,
-                            "&:hover": {
-                              backgroundColor: "#E8F5E9",
-                            },
-                          }}
-                        >
-                          Explore →
-                        </Button>
-                      </CardContent>
-                    </Card>
-                  </motion.div>
-                </Grid>
-              ))}
-          </Grid>
-        </Container>
-      </Box>
+      <NearbyPlaces place={place} />
 
       {/* Copy Success Snackbar */}
       <Snackbar
