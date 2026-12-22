@@ -35,6 +35,7 @@ import ShareIcon from "@mui/icons-material/Share";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
 import WeatherCard from "@/components/WeatherCard";
 import NearbyPlaces from "@/components/NearbyPlaces";
+import AdvisoryPanel from "@/components/AdvisoryPanel";
 
 const DEFAULT_PLACE_IMAGE = "/imageForProject/place-placeholder.svg";
 
@@ -228,8 +229,11 @@ const decodedName = decodeURIComponent(name as string);
         </Box>
       </Box>
 
+      {/* Advisories: verified dates, closures and monsoon caution */}
+      <AdvisoryPanel place={place} />
+
       {/* Action Buttons Bar */}
-      <Container className="relative z-40 -mt-8 mb-8">
+      <Container className="relative z-40 mt-6 mb-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
